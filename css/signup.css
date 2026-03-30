@@ -1,0 +1,74 @@
+body {
+    margin: 2%;
+    background-color: #000;
+    color: #fff; /* Set all text to white by default */
+}
+
+.container {
+    width: 45%;
+    background-color: black;
+    border: 1px solid rgb(235, 235, 235);
+    border-radius: 8px;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0 3px 5px 0 rgba(240, 240, 240, 0.3);
+    animation: transitionIn-Y-over 0.5s;
+}
+
+td {
+    text-align: center;
+    color: #fff; /* Ensure table text is white */
+}
+
+.header-text {
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+    color: #fff; /* White text for headers */
+}
+
+.sub-text {
+    font-size: 15px;
+    color: #fff; /* White for subtext */
+}
+
+.form-label {
+    color: #fff; /* White for form labels */
+    text-align: left;
+    font-size: 14px;
+}
+
+.label-td {
+    text-align: left;
+    padding-top: 10px;
+    color: #fff; /* Ensure all label text is white */
+}
+
+.hover-link1 {
+    font-weight: bold;
+    color: #fff; /* White color for links */
+}
+
+.hover-link1:hover {
+    opacity: 0.8;
+    transition: 0.5s;
+    color: #ddd; /* Slight change on hover for emphasis */
+}
+
+.login-btn {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 100%;
+    background-color: #fff; /* White background for the button */
+    color: #000; /* Black text for contrast */
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #ddd; /* Lighter background on hover */
+}

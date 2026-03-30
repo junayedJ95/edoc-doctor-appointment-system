@@ -1,0 +1,77 @@
+body {
+    margin: 7%;
+    /*background-color: #000; /* Background is black */
+    /*color: #fff; /* Set all text to white globally */
+    background-image: url(../img/b4.jpg); /* Add your background image */
+    background-size: cover; /* Ensure the image covers the entire background */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+}
+
+.container {
+    width: 45%;
+    background-color: #000; /* Container background black */
+    border: 1px solid rgb(235, 235, 235);
+    border-radius: 8px;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0 3px 5px 0 rgba(240, 240, 240, 0.3);
+    animation: transitionIn-Y-over 0.5s;
+}
+
+td {
+    text-align: center;
+    color: #fff; /* White text in table cells */
+}
+
+.header-text {
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    color: #fff; /* White header text */
+}
+
+.sub-text {
+    font-size: 15px;
+    color: #fff; /* White sub-text */
+}
+
+.form-label {
+    color: #fff; /* White form labels */
+    text-align: left;
+    font-size: 14px;
+}
+
+.label-td {
+    text-align: left;
+    padding-top: 10px;
+    color: #fff; /* White label text */
+}
+
+.hover-link1 {
+    font-weight: bold;
+    color: #fff; /* White hover link text */
+}
+
+.hover-link1:hover {
+    opacity: 0.8;
+    transition: 0.5s;
+    color: #ccc; /* Light gray on hover */
+}
+
+.login-btn {
+    margin-bottom: 15px;
+    width: 100%;
+    background-color: ; /* Dark background for button */
+    color: #fff; /* White text on button */
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #555; /* Darker button on hover */
+}
